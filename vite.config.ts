@@ -8,19 +8,34 @@ export default defineConfig({
 	plugins: [
 		react(),
 		tailwindcss(),
+
 		VitePWA({
-			registerType: "autoUpdate",
-			includeAssets: ["favicon.ico"],
+			registerType: "prompt",
+			injectRegister: false,
+
+			pwaAssets: {
+				disabled: false,
+				config: true,
+			},
+
 			manifest: {
 				name: "Map App",
 				short_name: "MapApp",
-				description: "Map App yayyyy",
+				description: "Cool Map App yay",
 				theme_color: "#ffffff",
-				background_color: "#ffffff",
-				display: "standalone",
-				scope: "/",
-				start_url: "/",
-				icons: [],
+			},
+
+			workbox: {
+				globPatterns: ["**/*.{js,css,html,svg,png,ico}"],
+				cleanupOutdatedCaches: true,
+				clientsClaim: true,
+			},
+
+			devOptions: {
+				enabled: false,
+				navigateFallback: "index.html",
+				suppressWarnings: true,
+				type: "module",
 			},
 		}),
 	],

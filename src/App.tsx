@@ -9,6 +9,7 @@ import type { LatLng } from "leaflet";
 import icon from "leaflet/dist/images/marker-icon.png";
 import iconShadow from "leaflet/dist/images/marker-shadow.png";
 import L from "leaflet";
+import PWABadge from "./pwa/PWABadge";
 
 let DefaultIcon = L.icon({
 	iconUrl: icon,
@@ -39,6 +40,7 @@ function App() {
 					</MapChange>
 				</div>
 			</LocationContext>
+			<PWABadge />
 		</>
 	);
 }
