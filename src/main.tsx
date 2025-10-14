@@ -10,9 +10,11 @@ import "@fontsource/roboto/700.css";
 
 import "leaflet/dist/leaflet.css";
 import "leaflet-routing-machine/dist/leaflet-routing-machine.css";
+import ReloadPrompt from "./pwa/ReloadPrompt.tsx";
 
 createRoot(document.getElementById("root")!).render(
 	<StrictMode>
 		<App />
+		<ReloadPrompt />
 	</StrictMode>,
 );
