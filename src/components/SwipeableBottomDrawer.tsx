@@ -1,5 +1,5 @@
 import { Global } from "@emotion/react";
-import { Skeleton, styled, SwipeableDrawer, Typography } from "@mui/material";
+import { styled, SwipeableDrawer, Typography } from "@mui/material";
 import { grey } from "@mui/material/colors";
 import { useState } from "react";
 

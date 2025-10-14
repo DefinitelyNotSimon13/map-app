@@ -1,9 +1,9 @@
 import { MapContainer, TileLayer } from "react-leaflet";
 import RoutingMachine from "./RoutingMachine";
-import { useContext } from "react";
+import { useContext, type ReactElement } from "react";
 import { LocationContext } from "../Context";
 
-export default function MapChange({ children }) {
+export default function MapChange({ children }: { children: ReactElement[] }) {
 	const { currentLocation, targetLocation } = useContext(LocationContext);
 
 	return (

@@ -1,5 +1,5 @@
 import { useContext, useEffect, useState } from "react";
-import { Marker, Popup, useMapEvent } from "react-leaflet";
+import { Marker, Popup, useMapEvents } from "react-leaflet";
 import { LocationContext } from "../Context";
 
 export default function LocationMarker() {
@@ -9,20 +9,22 @@ export default function LocationMarker() {
 		setCurrentLocation,
 		setTargetLocation,
 	} = useContext(LocationContext);
-	const [position, setPosition] = useState(null);
+	const [_, setPosition] = useState(null);
 
-	const map = useMapEvent({
-		click(e) {
+	/* tslint:disable */
+	const map = useMapEvents({
+		click(e: any) {
 			console.log(e.latlng);
 			setTargetLocation(e.latlng);
 			map.panTo(e.latlng);
 		},
-		locationfound(e) {
+		locationfound(e: any) {
 			setCurrentLocation(e.latlng);
 			setPosition(e.latlng);
 			map.setView(e.latlng, map.getZoom());
 		},
 	});
+	/* tslint:enable */
 
 	useEffect(() => {
 		map.locate();

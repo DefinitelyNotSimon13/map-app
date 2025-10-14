@@ -11,6 +11,6 @@ type _LocationContext = {
 export const LocationContext = createContext<_LocationContext>({
 	currentLocation: null,
 	targetLocation: null,
-	setCurrentLocation: () => { },
-	setTargetLocation: () => { },
+	setCurrentLocation: () => {},
+	setTargetLocation: () => {},
 });

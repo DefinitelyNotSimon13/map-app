@@ -1,9 +1,8 @@
-import { Suspense, useContext, useEffect, useState } from "react";
+import { useState } from "react";
 import LocationMarker from "./components/LocationMarker";
 import MapChange from "./components/MapChange";
 import Pois from "./components/Pois";
 import TopBar from "./components/TopBar";
-import { MapContainer, Marker, Popup, TileLayer } from "react-leaflet";
 import { LocationContext } from "./Context";
 import type { LatLng } from "leaflet";
 

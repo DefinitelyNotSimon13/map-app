@@ -7,7 +7,7 @@ import {
 	Typography,
 } from "@mui/material";
 import type { Poi } from "./Pois";
-import { Circle, Marker, Popup } from "react-leaflet";
+import { Circle, Popup } from "react-leaflet";
 
 export default function PoiCard({ poi }: { poi: Poi }) {
 	return (
